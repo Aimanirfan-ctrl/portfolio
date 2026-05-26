@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aiman Irfan - Portfolio</title>
+    
+    <style>
+        /* Reset Basic Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        /* Header & Navbar */
+        header {
+            background-color: #1a1a1a;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #2a2a2a;
+        }
+
+        header .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        header .logo span {
+            color: #00b4d8; /* Cyan accent color */
+        }
+
+        header nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        header nav ul li {
+            margin-left: 20px;
+        }
+
+        header nav ul li a {
+            color: #ccc;
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        header nav ul li a:hover {
+            color: #00b4d8;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)), #121212;
+            height: 75vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        .hero-content .highlight {
+            color: #00b4d8;
+        }
+
+        .hero-content h2 {
+            font-size: 24px;
+            color: #bbb;
+            margin-bottom: 20px;
+            font-weight: 300;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            color: #888;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #00b4d8;
+            color: #fff;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #0077b6;
+            transform: translateY(-3px);
+        }
+
+        /* Sections Common Headings */
+        .about-section, .skills-section, .portfolio-section {
+            padding: 60px 0;
+        }
+
+        .about-section {
+            background-color: #1a1a1a;
+        }
+
+        h2.section-title {
+            font-size: 32px;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        h2.section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: #00b4d8;
+            margin: 10px auto 0 auto;
+        }
+
+        .about-section p {
+            max-width: 800px;
+            margin: 20px auto 0 auto;
+            font-size: 16px;
+            color: #ccc;
+        }
+
+        /* Flexbox Layout for Columns */
+        .custom-grid {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        /* Two Column Layout Style */
+        .custom-card {
+            background-color: #1a1a1a;
+            padding: 30px;
+            border-radius: 8px;
+            width: 48%; /* 2 columns ke liye 48% perfect hai */
+            text-align: left;
+            border-bottom: 4px solid #2a2a2a;
+            transition: border-color 0.3s, transform 0.3s;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        .skills-section .custom-card {
+            text-align: center;
+        }
+
+        .portfolio-section .custom-card {
+            background-color: #121212;
+        }
+
+        .custom-card:hover {
+            border-color: #00b4d8;
+            transform: translateY(-5px);
+        }
+
+        .custom-card h3 {
+            margin-bottom: 15px;
+            font-size: 22px;
+            color: #00b4d8;
+        }
+
+        .custom-card p {
+            color: #ccc;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #121212;
+            text-align: center;
+            padding: 30px;
+            color: #666;
+            font-size: 14px;
+            border-top: 1px solid #2a2a2a;
+        }
+
+        /* Mobile Responsive setting */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+            header nav ul {
+                margin-top: 15px;
+            }
+            .custom-grid {
+                flex-direction: column;
+            }
+            .custom-card {
+                width: 100%;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Aiman<span>.</span></div>
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#portfolio">Services</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Aiman Irfan</span></h1>
+            <h2>Software Engineer & Graphic Designer</h2>
+            <p>Building logic with clean code and creating beautiful brand identities.</p>
+            <a href="#portfolio" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <p>I am a 2nd-year Software Engineering student with 2 years of professional experience in Graphic Designing and Brand Identity development. I specialized in creating beautiful visual assets and transforming design logic into clean frontend web solutions.</p>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">Core Skills</h2>
+            <div class="custom-grid">
+                <div class="custom-card">
+                    <h3>Software & Web Engineering</h3>
+                    <p>Writing clean structures using HTML5, CSS3, core PHP programming, and building responsive layouts using advanced CSS techniques like Flexbox.</p>
+                </div>
+                <div class="custom-card">
+                    <h3>Graphic Design & Branding</h3>
+                    <p>Expert in Canva, conceptualizing unique minimalist logos, brand stationary kits, social media posters, and premium product packaging mockups.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio-section">
+        <div class="container">
+            <h2 class="section-title">Services & Expertise</h2>
+            <div class="custom-grid">
+                
+                <div class="custom-card">
+                    <h3>Brand Identity Design</h3>
+                    <p>Creating professional layout structures, premium skincare aesthetics, corporate stationery, business cards, and vector logos designed for long-term brand building.</p>
+                </div>
+
+                <div class="custom-card">
+                    <h3>Web Development & Management</h3>
+                    <p>Developing fully customized websites, handling WordPress setup, Elementor theme building, WooCommerce e-commerce integration, and backend PHP components.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Aiman Irfan. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
